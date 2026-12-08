@@ -1,0 +1,13 @@
+# Versions used for the results in the paper (Python 3.10.20).
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+xgboost==3.2.0
+torch==2.5.1
+optuna==4.9.0
+scipy==1.14.1
+pytest==8.3.3
+
+# torch 2.5.1 was installed with the CUDA 12.1 build:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+# The XGB models run on the CPU and the LSTM models on the GPUs.
